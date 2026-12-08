@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-labelledby="t">
+  <title id="t">Más de 3 años construyendo productos · ~3,000 usuarios en producción · 9 proyectos entregados · Autor principal en un congreso de la UNAM</title>
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#C2410C"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .card { opacity: 0; animation: in .7s ease-out forwards; }
+    .c2 { animation-delay: .15s } .c3 { animation-delay: .3s } .c4 { animation-delay: .45s }
+    @keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+    @media (prefers-reduced-motion: reduce) { .card { animation: none; opacity: 1; } }
+  </style>
+
+  <g class="card">
+    <rect x="4" y="4" width="282" height="152" rx="18" fill="#0F172A" stroke="#334155"/>
+    <rect x="28" y="28" width="36" height="4" rx="2" fill="url(#accent)"/>
+    <text x="28" y="88" fill="url(#accent)" font-size="44" font-weight="700">3+</text>
+    <text x="28" y="120" fill="#E2E8F0" font-size="19" font-weight="600">años construyendo</text>
+    <text x="28" y="143" fill="#94A3B8" font-size="16">productos SaaS, web y móviles</text>
+  </g>
+  <g class="card c2">
+    <rect x="309" y="4" width="282" height="152" rx="18" fill="#0F172A" stroke="#334155"/>
+    <rect x="333" y="28" width="36" height="4" rx="2" fill="url(#accent)"/>
+    <text x="333" y="88" fill="url(#accent)" font-size="44" font-weight="700">~3,000</text>
+    <text x="333" y="120" fill="#E2E8F0" font-size="19" font-weight="600">usuarios en producción</text>
+    <text x="333" y="143" fill="#94A3B8" font-size="16">en un SaaS multiempresa en AWS</text>
+  </g>
+  <g class="card c3">
+    <rect x="614" y="4" width="282" height="152" rx="18" fill="#0F172A" stroke="#334155"/>
+    <rect x="638" y="28" width="36" height="4" rx="2" fill="url(#accent)"/>
+    <text x="638" y="88" fill="url(#accent)" font-size="44" font-weight="700">9</text>
+    <text x="638" y="120" fill="#E2E8F0" font-size="19" font-weight="600">proyectos entregados</text>
+    <text x="638" y="143" fill="#94A3B8" font-size="16">de la idea a producción</text>
+  </g>
+  <g class="card c4">
+    <rect x="919" y="4" width="277" height="152" rx="18" fill="#0F172A" stroke="#334155"/>
+    <rect x="943" y="28" width="36" height="4" rx="2" fill="url(#accent)"/>
+    <text x="943" y="88" fill="url(#accent)" font-size="44" font-weight="700">UNAM</text>
+    <text x="943" y="120" fill="#E2E8F0" font-size="19" font-weight="600">autor principal</text>
+    <text x="943" y="143" fill="#94A3B8" font-size="16">8° Congreso CEIAAIT, 2025</text>
+  </g>
+</svg>

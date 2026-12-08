@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="t">
+  <title id="t">Cómo trabajo: 1. Entender el problema del negocio y validar el alcance con el cliente. 2. Diseñar una arquitectura que se pueda mantener, con decisiones documentadas. 3. Probar: todo lo que entrego lleva pruebas y un despliegue repetible. 4. Medir el resultado con métricas de ventas, uso o rendimiento.</title>
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#C2410C"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .step { opacity: 0; animation: in .7s ease-out forwards; }
+    .s2 { animation-delay: .2s } .s3 { animation-delay: .4s } .s4 { animation-delay: .6s }
+    @keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+    /* Un punto recorre la línea de un paso al siguiente */
+    .runner { animation: run 6s ease-in-out infinite; }
+    @keyframes run { 0% { transform: translateX(0) } 100% { transform: translateX(900px) } }
+    @media (prefers-reduced-motion: reduce) { .step { animation: none; opacity: 1; } .runner { display: none; } }
+  </style>
+
+  <rect x="150" y="57" width="900" height="2" fill="#334155"/>
+  <circle class="runner" cx="150" cy="58" r="5" fill="#F97316"/>
+
+  <g class="step">
+    <circle cx="150" cy="58" r="30" fill="#0F172A" stroke="url(#accent)" stroke-width="3"/>
+    <text x="150" y="66" fill="#FB923C" font-size="22" font-weight="700" text-anchor="middle">01</text>
+    <rect x="20" y="108" width="260" height="166" rx="16" fill="#0F172A" stroke="#334155"/>
+    <text x="40" y="144" fill="#F8FAFC" font-size="22" font-weight="700">Entender</text>
+    <text fill="#94A3B8" font-size="17"><tspan x="40" y="178">Primero el problema del</tspan><tspan x="40" dy="24">negocio: valido el alcance</tspan><tspan x="40" dy="24">con el cliente antes de</tspan><tspan x="40" dy="24">escribir código.</tspan></text>
+  </g>
+
+  <g class="step s2">
+    <circle cx="450" cy="58" r="30" fill="#0F172A" stroke="url(#accent)" stroke-width="3"/>
+    <text x="450" y="66" fill="#FB923C" font-size="22" font-weight="700" text-anchor="middle">02</text>
+    <rect x="320" y="108" width="260" height="166" rx="16" fill="#0F172A" stroke="#334155"/>
+    <text x="340" y="144" fill="#F8FAFC" font-size="22" font-weight="700">Diseñar</text>
+    <text fill="#94A3B8" font-size="17"><tspan x="340" y="178">Arquitectura pensada para</tspan><tspan x="340" dy="24">mantenerse: capas claras</tspan><tspan x="340" dy="24">y decisiones documentadas</tspan><tspan x="340" dy="24">con su porqué.</tspan></text>
+  </g>
+
+  <g class="step s3">
+    <circle cx="750" cy="58" r="30" fill="#0F172A" stroke="url(#accent)" stroke-width="3"/>
+    <text x="750" y="66" fill="#FB923C" font-size="22" font-weight="700" text-anchor="middle">03</text>
+    <rect x="620" y="108" width="260" height="166" rx="16" fill="#0F172A" stroke="#334155"/>
+    <text x="640" y="144" fill="#F8FAFC" font-size="22" font-weight="700">Probar</text>
+    <text fill="#94A3B8" font-size="17"><tspan x="640" y="178">Nada sale sin pruebas:</tspan><tspan x="640" dy="24">unitarias, E2E y un</tspan><tspan x="640" dy="24">despliegue que se puede</tspan><tspan x="640" dy="24">repetir sin sustos.</tspan></text>
+  </g>
+
+  <g class="step s4">
+    <circle cx="1050" cy="58" r="30" fill="#0F172A" stroke="url(#accent)" stroke-width="3"/>
+    <text x="1050" y="66" fill="#FB923C" font-size="22" font-weight="700" text-anchor="middle">04</text>
+    <rect x="920" y="108" width="260" height="166" rx="16" fill="#0F172A" stroke="#334155"/>
+    <text x="940" y="144" fill="#F8FAFC" font-size="22" font-weight="700">Medir</text>
+    <text fill="#94A3B8" font-size="17"><tspan x="940" y="178">Resultados con métricas</tspan><tspan x="940" dy="24">de ventas, uso o</tspan><tspan x="940" dy="24">rendimiento, no solo</tspan><tspan x="940" dy="24">«ya funciona».</tspan></text>
+  </g>
+</svg>
