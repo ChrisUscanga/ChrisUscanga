@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Christian Uscanga Parra · Ingeniero de Software, Desarrollador Full-Stack y Líder técnico. Convierto procesos manuales en software automatizado, estable y medible." />
+  <img src="./assets/banner.svg" width="100%" alt="Christian Uscanga Parra · Ingeniero de Software, Desarrollador Full-Stack. Convierto procesos manuales en software automatizado, estable y medible." />
 </p>
 
 <p align="center">
