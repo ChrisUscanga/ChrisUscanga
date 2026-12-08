@@ -20,6 +20,8 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          # Token propio (solo read:user): el automático no ve las contribuciones privadas.
+          github_token: ${{ secrets.LOMBRIZ_TOKEN }}
           outputs: |
             dist/lombriz.svg?color_snake=#C2410C
             dist/lombriz-oscuro.svg?palette=github-dark&color_snake=#F97316
