@@ -73,7 +73,7 @@ La mayoría son proyectos para clientes con código privado. En mi [portafolio](
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChrisUscanga/ChrisUscanga/output/lombriz-oscuro.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChrisUscanga/ChrisUscanga/output/lombriz-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChrisUscanga/ChrisUscanga/output/lombriz.svg" />
     <img alt="Una lombriz recorre mi gráfica de contribuciones de GitHub" src="https://raw.githubusercontent.com/ChrisUscanga/ChrisUscanga/output/lombriz.svg" />
   </picture>
